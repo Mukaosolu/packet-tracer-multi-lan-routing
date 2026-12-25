@@ -1,0 +1,24 @@
+# Windows & OneDrive noise
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+*.lnk
+
+# Temporary / backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Packet Tracer autosave / lock files (keep your main .pkt file)
+*.pka.bak
+*.pkt.bak
+*.lock
+
+# Editor / OS metadata
+.DS_Store
+.vscode/
+.idea/
